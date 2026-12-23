@@ -30,7 +30,7 @@ const char* TWITCH_USER = "justinfan0815";
 // --------------------------------------------------
 
 #define SCREEN_WIDTH 128
-#define SCREEN_HEIGHT 64
+#define SCREEN_HEIGHT 32
 
 #define OLED_SDA 2
 #define OLED_SCL 3
